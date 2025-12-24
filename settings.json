@@ -1,0 +1,6 @@
+{
+  "mode": "Work",
+  "work_interval_h": 0.5,
+  "free_interval_h": 1.0,
+  "running": true
+}
